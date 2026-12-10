@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2440mm" height="1220mm" viewBox="0 0 2440 1220">
+  <g transform="translate(0,1220) scale(1,-1)">
+  <path d="M 0 1220 L 0 0 L 2440 0 L 2440 1220 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 1482.501 1084.9999 L 1970.0013 1084.9999 L 1970.0012 729.9999 L 1482.501 729.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 990.0006 1084.9999 L 1477.5007 1084.9999 L 1477.5007 729.9999 L 990.0005 729.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 497.5002 1084.9999 L 985.0004 1084.9999 L 985.0004 729.9999 L 497.5002 729.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 5.0003 1084.9999 L 492.5003 1084.9999 L 492.5002 729.9999 L 5.0002 729.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 1850.0005 724.9998 L 2337.5007 724.9998 L 2337.5005 369.9997 L 1850.0002 369.9998 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 2320.0012 729.9996 L 1975.0011 729.9996 L 1975.0011 1199.9995 L 2320.0012 1199.9995 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 1850.0005 360.0002 L 2337.5007 360.0001 L 2337.5005 5.0001 L 1850.0002 5.0001 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 5.0005 5 L 5.0005 724.9998 L 1845.0004 724.9998 L 1845.0004 5 Z" fill="none" stroke="#000" stroke-width="1"/>
+  </g>
+</svg>

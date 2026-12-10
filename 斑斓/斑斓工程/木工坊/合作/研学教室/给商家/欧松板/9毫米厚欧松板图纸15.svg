@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2440mm" height="1220mm" viewBox="0 0 2440 1220">
+  <g transform="translate(0,1220) scale(1,-1)">
+  <path d="M -0.0024 1220.0001 L -0.0024 0.0001 L 2439.9976 0.0001 L 2439.9976 1220.0001 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 2004.9994 510 L 4.9994 510.0001 L 4.9994 1010.0001 L 2004.9994 1010 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 2004.9994 4.9999 L 4.9994 5.0001 L 4.9994 505.0001 L 2004.9994 504.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  </g>
+</svg>

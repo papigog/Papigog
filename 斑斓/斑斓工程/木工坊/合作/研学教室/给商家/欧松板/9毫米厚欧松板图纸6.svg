@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2440mm" height="1220mm" viewBox="0 0 2440 1220">
+  <g transform="translate(0,1220) scale(1,-1)">
+  <path d="M -0.0009 1220.0001 L -0.0009 0.0002 L 2439.999 0.0002 L 2439.999 1220.0001 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 1970.0009 510 L 1482.5007 510 L 1482.5007 980 L 1970.0011 979.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 1975.0015 509.9998 L 1975.0015 997.5001 L 2330.0017 997.4999 L 2330.0017 509.9998 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 1477.5005 510 L 990.0001 510 L 990.0002 980 L 1477.5005 979.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 2355 4.9999 L 2010.0002 4.9999 L 2010.0002 474.9999 L 2355 474.9998 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 985.0001 510 L 497.5 510 L 497.5 980 L 985.0002 979.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 492.5 510 L 5 510 L 5.0001 980 L 492.5 979.9999 Z" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M 2004.9999 4.9999 L 4.9997 5 L 4.9997 505 L 2004.9999 504.9998 Z" fill="none" stroke="#000" stroke-width="1"/>
+  </g>
+</svg>
